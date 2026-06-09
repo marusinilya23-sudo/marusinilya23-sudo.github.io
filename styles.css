@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #020409, #000);
+  color: #00ff9d;
+}
+
+.stars {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url('https://raw.githubusercontent.com/VincentGarreau/particles.js/master/demo/media/starfield.png');
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  text-shadow: 0 0 20px #00ff9d;
+}
+
+.subtitle {
+  opacity: 0.8;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(0, 20, 15, 0.7);
+  border: 1px solid rgba(0, 255, 157, 0.3);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(0,255,157,0.15);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 30px rgba(0,255,157,0.3);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #00ffd0;
+}
+
+.card a {
+  color: #00ff9d;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.card a:hover {
+  border-bottom: 1px solid #00ff9d;
+  text-shadow: 0 0 10px #00ff9d;
+}
+
+.profile img {
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid #00ff9d;
+  box-shadow: 0 0 25px #00ff9d;
+}
+
+.warning {
+  border-color: #ff004c;
+  box-shadow: 0 0 20px #ff004c;
+}
+
+.status {
+  border-color: #00aaff;
+  box-shadow: 0 0 20px #00aaff;
+}
